@@ -4,6 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using Windows.UI;
+using Windows.UI.Xaml;
 using Windows.UI.Xaml.Media;
 using Windows.UI.Xaml.Shapes;
 
@@ -22,15 +23,29 @@ namespace TrafficLights.Objects
         private Ellipse _red;
         private Ellipse _yellow;
         private Ellipse _green;
+
         private StateType _state = StateType.red;
         private ModeType _mode= ModeType.manual;
+
+        private DispatcherTimer _ChangeStateAutoTimer;
 
         public TrafficLights(Ellipse red, Ellipse yellow, Ellipse green) 
         {
             _red = red;
             _yellow = yellow;
             _green = green;
+
+            _ChangeStateAutoTimer = new DispatcherTimer();
+            _ChangeStateAutoTimer.Stop();
+            _ChangeStateAutoTimer.Interval = TimeSpan.FromSeconds(5);
+            _ChangeStateAutoTimer.Tick += _ChangeStateAutoTimer_Tick;
         }
+
+        private void _ChangeStateAutoTimer_Tick(object sender, object e)
+        {
+            ChangeState();
+        }
+
         private void View()
         {
             switch (_state)

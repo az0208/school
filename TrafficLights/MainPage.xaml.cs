@@ -26,17 +26,17 @@ namespace TrafficLights
         public MainPage()
         {
             this.InitializeComponent();
-            _trafficlights = new TrafficLights.Objects.TrafficLights()
+            _trafficlights = new TrafficLights.Objects.TrafficLights(RedLight, YellowLight, GreenLight);
         }
 
         private void AutoButton_Click(object sender, RoutedEventArgs e)
         {
-
+            
         }
 
         private void ManualButton_Click(object sender, RoutedEventArgs e)
         {
-
+            _trafficlights.ChangeState();
         }
     }
 }
