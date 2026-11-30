@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using Windows.UI;
+using Windows.UI.Xaml.Media;
 using Windows.UI.Xaml.Shapes;
 
 namespace TrafficLights.Objects
@@ -28,6 +30,37 @@ namespace TrafficLights.Objects
             _red = red;
             _yellow = yellow;
             _green = green;
+        }
+        private void View()
+        {
+            switch (_state)
+            {
+                case StateType.red:
+                    _red.Fill = new SolidColorBrush(Colors.Red);
+                    _yellow.Fill = new SolidColorBrush(Colors.Black);
+                    _green.Fill = new SolidColorBrush(Colors.Black);
+                    break;
+                case StateType.yellow:
+                    _red.Fill = new SolidColorBrush(Colors.Black);
+                    _yellow.Fill = new SolidColorBrush(Colors.Yellow);
+                    _green.Fill = new SolidColorBrush(Colors.Black);
+                    break;
+                case StateType.green:
+                    _red.Fill = new SolidColorBrush(Colors.Black);
+                    _yellow.Fill = new SolidColorBrush(Colors.Black);
+                    _green.Fill = new SolidColorBrush(Colors.Green);
+                    break;
+            }
+        }
+        public void ChangeState()
+        {
+            switch(_state)
+            {
+                case StateType.red: _state = StateType.yellow; break;
+                case StateType.yellow: _state = StateType.green; break;
+                case StateType.green: _state = StateType.red; break;
+            }
+            View();
         }
     }
 }

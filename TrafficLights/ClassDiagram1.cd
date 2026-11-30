@@ -21,17 +21,10 @@
       <FileName>Objects\Robot.cs</FileName>
     </TypeIdentifier>
   </Class>
-  <Class Name="TrafficLights.Objects.TrafficLights" Collapsed="true">
-    <Position X="6.5" Y="0.75" Width="1.5" />
-    <TypeIdentifier>
-      <HashCode>BAAAAAAAAgAAAAIAAgAACAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
-      <FileName>Objects\TrafficLights.cs</FileName>
-    </TypeIdentifier>
-  </Class>
   <Class Name="TrafficLights.MainPage" Collapsed="true">
     <Position X="11.75" Y="3" Width="1.5" />
     <TypeIdentifier>
-      <HashCode>QAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <HashCode>QAAAAAAAAAAAgAAAAAAAAQAAAAAAAAAAAAAAAAAAAAA=</HashCode>
       <FileName>MainPage.xaml.cs</FileName>
     </TypeIdentifier>
     <Lollipop Position="0.2" />
@@ -43,6 +36,13 @@
       <FileName>App.xaml.cs</FileName>
     </TypeIdentifier>
     <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="TrafficLights.Objects.TrafficLights" Collapsed="true">
+    <Position X="6.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAAgAABAIAAgAACAAAAAABAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Objects\TrafficLights.cs</FileName>
+    </TypeIdentifier>
   </Class>
   <Font Name="Segoe UI" Size="9" />
 </ClassDiagram>

@@ -22,9 +22,11 @@ namespace TrafficLights
     /// </summary>
     public sealed partial class MainPage : Page
     {
+        private TrafficLights.Objects.TrafficLights _trafficlights;
         public MainPage()
         {
             this.InitializeComponent();
+            _trafficlights = new TrafficLights.Objects.TrafficLights()
         }
 
         private void AutoButton_Click(object sender, RoutedEventArgs e)
