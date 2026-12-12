@@ -37,8 +37,19 @@ namespace TrafficLights.Objects
 
             _ChangeStateAutoTimer = new DispatcherTimer();
             _ChangeStateAutoTimer.Stop();
-            _ChangeStateAutoTimer.Interval = TimeSpan.FromSeconds(5);
+            _ChangeStateAutoTimer.Interval = TimeSpan.FromSeconds(2);
             _ChangeStateAutoTimer.Tick += _ChangeStateAutoTimer_Tick;
+        }
+        public void StartAuto()
+        {
+            _mode = ModeType.automatic;
+            _ChangeStateAutoTimer.Start();
+        }
+
+        public void StopAuto()
+        {
+            _mode = ModeType.manual;
+            _ChangeStateAutoTimer.Stop();
         }
 
         private void _ChangeStateAutoTimer_Tick(object sender, object e)

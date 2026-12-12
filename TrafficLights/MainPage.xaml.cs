@@ -12,6 +12,7 @@ using Windows.UI.Xaml.Data;
 using Windows.UI.Xaml.Input;
 using Windows.UI.Xaml.Media;
 using Windows.UI.Xaml.Navigation;
+using static TrafficLights.Objects.TrafficLights;
 
 // The Blank Page item template is documented at https://go.microsoft.com/fwlink/?LinkId=402352&clcid=0x409
 
@@ -31,11 +32,12 @@ namespace TrafficLights
 
         private void AutoButton_Click(object sender, RoutedEventArgs e)
         {
-            
+            _trafficlights.StartAuto();
         }
 
         private void ManualButton_Click(object sender, RoutedEventArgs e)
         {
+            _trafficlights.StopAuto();
             _trafficlights.ChangeState();
         }
     }
