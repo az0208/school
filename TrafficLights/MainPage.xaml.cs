@@ -24,6 +24,7 @@ namespace TrafficLights
     public sealed partial class MainPage : Page
     {
         private TrafficLights.Objects.TrafficLights _trafficlights;
+
         public MainPage()
         {
             this.InitializeComponent();
@@ -32,12 +33,22 @@ namespace TrafficLights
 
         private void AutoButton_Click(object sender, RoutedEventArgs e)
         {
-            _trafficlights.StartAuto();
+            if (_trafficlights.Mode != ModeType.automatic)
+            {
+                _trafficlights.StartAuto();
+                AutoButton.Content = "Stop";
+                ManualButton.IsEnabled = false;
+            }
+            else
+            {
+                _trafficlights.StopAuto();
+                AutoButton.Content = "Auto";
+                ManualButton.IsEnabled = true;
+            }
         }
 
         private void ManualButton_Click(object sender, RoutedEventArgs e)
         {
-            _trafficlights.StopAuto();
             _trafficlights.ChangeState();
         }
     }

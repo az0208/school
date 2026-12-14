@@ -16,7 +16,7 @@ namespace TrafficLights.Objects
         {
             red, yellow, green
         }
-        public enum ModeType 
+        public enum ModeType
         {
             automatic, manual
         }
@@ -25,11 +25,13 @@ namespace TrafficLights.Objects
         private Ellipse _green;
 
         private StateType _state = StateType.red;
-        private ModeType _mode= ModeType.manual;
+        private ModeType _mode = ModeType.manual;
+
+        public ModeType Mode => _mode;
 
         private DispatcherTimer _ChangeStateAutoTimer;
 
-        public TrafficLights(Ellipse red, Ellipse yellow, Ellipse green) 
+        public TrafficLights(Ellipse red, Ellipse yellow, Ellipse green)
         {
             _red = red;
             _yellow = yellow;
@@ -40,6 +42,7 @@ namespace TrafficLights.Objects
             _ChangeStateAutoTimer.Interval = TimeSpan.FromSeconds(2);
             _ChangeStateAutoTimer.Tick += _ChangeStateAutoTimer_Tick;
         }
+
         public void StartAuto()
         {
             _mode = ModeType.automatic;
@@ -78,9 +81,10 @@ namespace TrafficLights.Objects
                     break;
             }
         }
+
         public void ChangeState()
         {
-            switch(_state)
+            switch (_state)
             {
                 case StateType.red: _state = StateType.yellow; break;
                 case StateType.yellow: _state = StateType.green; break;
