@@ -47,7 +47,7 @@ namespace TrafficLights.Objects
         {
             _mode = ModeType.automatic;
             _ChangeStateAutoTimer.Start();
-        }
+        } 
 
         public void StopAuto()
         {

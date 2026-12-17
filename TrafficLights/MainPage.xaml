@@ -53,8 +53,8 @@
         </Grid.ColumnDefinitions>
         <Button x:Name="AutoButton" Grid.Row="0" Grid.RowSpan="3" Grid.Column="0" Grid.ColumnSpan="3" Content="Auto" FontSize="60" BorderBrush="WhiteSmoke" BorderThickness="5" VerticalAlignment="Stretch" HorizontalAlignment="Stretch" Click="AutoButton_Click" ></Button>
         <Button x:Name="ManualButton" Grid.Row="0" Grid.RowSpan="3" Grid.Column="14" Grid.ColumnSpan="3" Content="Manual" FontSize="60" BorderBrush="WhiteSmoke" BorderThickness="5" VerticalAlignment="Stretch" HorizontalAlignment="Stretch" Click="ManualButton_Click" ></Button>
-        <Image x:Name="ImgRobot" Grid.Row="11" Grid.RowSpan="11" Grid.Column="0" Grid.ColumnSpan="6" Source="/Assets/Characters/Robot/RobotIdleLeftSide.gif"/>
-        <Image x:Name="ImgDino" Grid.Row="12" Grid.RowSpan="9" Grid.Column="10" Grid.ColumnSpan="7" Source="/Assets/Characters/Dino/DinoIdleRightSide.gif"/>
+        <Image x:Name="ImgRobot" Grid.Row="11" Grid.RowSpan="11" Grid.Column="0" Grid.ColumnSpan="6" />
+        <Image x:Name="ImgDino" Grid.Row="12" Grid.RowSpan="9" Grid.Column="10" Grid.ColumnSpan="7" />
         <StackPanel Grid.Row="2" Grid.Column="7" Grid.ColumnSpan="3" Spacing="20" Grid.RowSpan="16" Background="Black" VerticalAlignment="Center">
             <Ellipse x:Name="RedLight" Height="180" Width="180" Fill="Red" />
             <Ellipse x:Name="YellowLight" Height="180" Width="180" Fill="Black"/>
