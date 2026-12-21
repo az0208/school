@@ -3,28 +3,28 @@
   <Class Name="TrafficLights.Objects.Character" Collapsed="true">
     <Position X="6.5" Y="2" Width="1.5" />
     <TypeIdentifier>
-      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <HashCode>AAAAAAAAAAAABAAAAAAACAAAAAABQAAAAAAAAAAAAAA=</HashCode>
       <FileName>Objects\Character.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="TrafficLights.Objects.Dino" Collapsed="true">
     <Position X="7.5" Y="3.25" Width="1.5" />
     <TypeIdentifier>
-      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAA=</HashCode>
       <FileName>Objects\Dino.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="TrafficLights.Objects.Robot" Collapsed="true">
     <Position X="5.5" Y="3.25" Width="1.5" />
     <TypeIdentifier>
-      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAA=</HashCode>
       <FileName>Objects\Robot.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="TrafficLights.MainPage" Collapsed="true">
     <Position X="11.75" Y="3" Width="1.5" />
     <TypeIdentifier>
-      <HashCode>QAAAAAAAAAAAgAAAAAAAAQAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <HashCode>QAAAAAAAAAAAgAAAAAABAQAAAABAAAAAAAAAAAAAAAA=</HashCode>
       <FileName>MainPage.xaml.cs</FileName>
     </TypeIdentifier>
     <Lollipop Position="0.2" />
@@ -40,8 +40,15 @@
   <Class Name="TrafficLights.Objects.TrafficLights" Collapsed="true">
     <Position X="6.5" Y="0.75" Width="1.5" />
     <TypeIdentifier>
-      <HashCode>BAAAAAAAAgAABAIAAgAACAAAAAABAAAAAAAAAAAAAAA=</HashCode>
+      <HashCode>BAAAAAAAAoAABAIAAgAACAAAAAABAAgQAAAABAAgAAA=</HashCode>
       <FileName>Objects\TrafficLights.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TrafficLights.Events" Collapsed="true">
+    <Position X="9.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Events.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Font Name="Segoe UI" Size="9" />

@@ -91,6 +91,7 @@ namespace TrafficLights.Objects
                 case StateType.green: _state = StateType.red; break;
             }
             View();
+            Events.OnChangeState?.Invoke(_state);
         }
     }
 }

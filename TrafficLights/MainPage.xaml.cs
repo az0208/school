@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Runtime.InteropServices.WindowsRuntime;
+using TrafficLights.Objects;
 using Windows.Foundation;
 using Windows.Foundation.Collections;
 using Windows.UI.Xaml;
@@ -24,11 +25,15 @@ namespace TrafficLights
     public sealed partial class MainPage : Page
     {
         private TrafficLights.Objects.TrafficLights _trafficlights;
+        private Character _dino;
+        private Character _robot;
 
         public MainPage()
         {
             this.InitializeComponent();
             _trafficlights = new TrafficLights.Objects.TrafficLights(RedLight, YellowLight, GreenLight);
+            _dino = new Dino(ImgDino);
+            _robot = new Robot(ImgRobot);
         }
 
         private void AutoButton_Click(object sender, RoutedEventArgs e)

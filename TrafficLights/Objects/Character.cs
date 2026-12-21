@@ -20,6 +20,7 @@ namespace TrafficLights.Objects
         {
             _image = image;
             View();
+            Events.OnChangeState += ChangeState;
         }
         protected virtual void View()
         {
