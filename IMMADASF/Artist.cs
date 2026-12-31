@@ -15,7 +15,7 @@ namespace IMMADASF
             this.NumberOfFans = NumberOfFans;
         }
 
-        public void PrintArtist()
+        public void ArtistPrint()
         {
             Console.WriteLine("I have a very soul because I am an Artist, I have", NumberOfFans, "fans that admire me");
         }

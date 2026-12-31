@@ -10,7 +10,7 @@ namespace IMMADASF
     {
         public Writer(int NumberOfFans) :base(NumberOfFans)
         {
-
+            this.NumberOfFans = NumberOfFans;
         }
         public void WriterPrint()
         {

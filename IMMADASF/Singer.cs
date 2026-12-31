@@ -10,7 +10,7 @@ namespace IMMADASF
     {
         public Singer(int NumberOfFans): base(NumberOfFans)
         {
-
+            this.NumberOfFans = NumberOfFans;
         }
         public void SingerPrint()
         {

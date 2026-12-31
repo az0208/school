@@ -10,7 +10,7 @@ namespace IMMADASF
     {
         public Painter(int NumberOfFans): base(NumberOfFans)
         {
-
+            this.NumberOfFans = NumberOfFans;
         }
         public void PainterPrint()
         {
