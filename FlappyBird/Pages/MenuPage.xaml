@@ -5,10 +5,68 @@
     xmlns:local="using:FlappyBird.Pages"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-    mc:Ignorable="d"
-    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+    mc:Ignorable="d">
+    <Page.Background>
+        <ImageBrush ImageSource="/Assets/FlappyBirdBackground.png" Stretch="UniformToFill" />
+    </Page.Background>
 
     <Grid>
-
+        <Grid.RowDefinitions>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Image x:Name="YellowBird" Source="/Assets/Birds/YellowFlappyBird.GIF" Grid.Row="1" Grid.RowSpan="6" Grid.Column="2" Grid.ColumnSpan="3"></Image>
+        <Image x:Name="PinkBird" Source="/Assets/Birds/PinkFlappyBird.GIF" Grid.Row="14" Grid.RowSpan="6" Grid.Column="5" Grid.ColumnSpan="3"></Image>
+        <Image x:Name="BlueBird" Source="/Assets/Birds/BlueFlappyBird.GIF" Grid.Row="8" Grid.RowSpan="6" Grid.Column="13" Grid.ColumnSpan="3"></Image>
+        <Image x:Name="Title" Source="/Assets/GUI/title_flappy_bird.png" Grid.Row="3" Grid.RowSpan="3" Grid.Column="6" Grid.ColumnSpan="6"></Image>
+        <Button x:Name="PlayButton"
+            Grid.Row="6"
+            Grid.RowSpan="2"
+            Grid.Column="7"
+            Grid.ColumnSpan="4"
+            Background="Transparent"
+            BorderThickness="0"
+            Padding="0">
+            <Image Source="/Assets/GUI/button_play.png" Stretch="Uniform" />
+        </Button>
     </Grid>
 </Page>

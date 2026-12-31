@@ -26,5 +26,10 @@ namespace FlappyBird.Pages
         {
             this.InitializeComponent();
         }
+
+        private void StartButton_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
     }
 }

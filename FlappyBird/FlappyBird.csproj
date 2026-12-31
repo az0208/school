@@ -119,6 +119,9 @@
     <Compile Include="App.xaml.cs">
       <DependentUpon>App.xaml</DependentUpon>
     </Compile>
+    <Compile Include="Pages\ChoosePage.xaml.cs">
+      <DependentUpon>ChoosePage.xaml</DependentUpon>
+    </Compile>
     <Compile Include="Pages\GamePage.xaml.cs">
       <DependentUpon>GamePage.xaml</DependentUpon>
     </Compile>
@@ -189,6 +192,15 @@
     <Content Include="Assets\App\Wide310x150Logo.scale-150.png" />
     <Content Include="Assets\App\Wide310x150Logo.scale-200.png" />
     <Content Include="Assets\App\Wide310x150Logo.scale-400.png" />
+    <Content Include="Assets\Birds\BlueFlappyBird.GIF" />
+    <Content Include="Assets\Birds\PinkFlappyBird.GIF" />
+    <Content Include="Assets\Birds\YellowFlappyBird.GIF" />
+    <Content Include="Assets\FlappyBirdBackGround.png" />
+    <Content Include="Assets\GUI\button_exit.png" />
+    <Content Include="Assets\GUI\button_help.png" />
+    <Content Include="Assets\GUI\button_options.png" />
+    <Content Include="Assets\GUI\button_play.png" />
+    <Content Include="Assets\GUI\title_flappy_bird.png" />
     <Content Include="Properties\Default.rd.xml" />
   </ItemGroup>
   <ItemGroup>
@@ -196,6 +208,10 @@
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
     </ApplicationDefinition>
+    <Page Include="Pages\ChoosePage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
     <Page Include="Pages\GamePage.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
